@@ -104,13 +104,17 @@ The app reads the key using:
 openai.api_key = os.getenv("OPENAI_API_KEY")
 ```
 
-So you must define it in your shell environment or load it from a `.env` file before starting the app:
+Copy the example environment file .env.example to .env, then replace the placeholder value YOUR_REAL_OPENAI_API_KEY with your real OpenAI API key:
 
 ```bash
-export OPENAI_API_KEY=your_openai_api_key
+cp .env.example .env
 ```
 
-If you use a `.env` file, make sure that environment variable is available to the process before running Streamlit.
+Then edit `.env` and update:
+
+```text
+OPENAI_API_KEY=YOUR_REAL_OPENAI_API_KEY
+```
 
 ## Step 6 - Run the Streamlit App
 
